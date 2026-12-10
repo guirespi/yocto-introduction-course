@@ -1,0 +1,24 @@
+CROSS_COMPILE=aarch64-linux-
+aarch64-linux-gcc.br_real (toolchains.bootlin.com 2026.08-1) 15.3.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+rm -f hello libmessage.so *.o
+aarch64-linux-gcc -Wall -Wextra -O2 -c main.c -o main.o
+aarch64-linux-gcc -Wall -Wextra -O2 -fPIC -c message.c -o message.o
+aarch64-linux-gcc -shared message.o -o libmessage.so
+aarch64-linux-gcc main.o -L. -lmessage -Wl,-rpath,'$ORIGIN' -o hello
+=== File outputs ===
+hello: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, for GNU/Linux 3.7.0, not stripped
+libmessage.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, not stripped
+=== Dynamic dependencies ===
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+=== Executable symbols ===
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+=== Shared library symbols ===
+     8: 00000000000005d0    12 FUNC    GLOBAL DEFAULT   11 print_message
+=== Runtime search path ===
+ 0x000000000000000f (RPATH)              Library rpath: [$ORIGIN]
+Build exit status: 0
