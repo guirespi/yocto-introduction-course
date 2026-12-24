@@ -1,0 +1,8 @@
+~ # uname -r
+6.12.122-v8-guido-ramirez+
+~ # cat /proc/version 
+Linux version 6.12.122-v8-guido-ramirez+ (guirespi@guirespi-LOQ-15ARP9) (aarch64-linux-gcc.br_real (t6
+~ # Output of cat /proc/cmdline
+/bin/sh: Output: not found
+~ linux/arch/arm64/boot$ sha256sum Image
+98e5d2e202a5ce2780246d1d90af9277e655e28ebeb6c6cfc65074f7d2dbaa79  Image

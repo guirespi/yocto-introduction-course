@@ -1,0 +1,79 @@
+U-Boot 2024.10 (Dec 10 2026 - 00:17:58 -0500)
+
+DRAM:  948 MiB (effective 3.9 GiB)
+RPI 4 Model B (0xc03115)
+Core:  213 devices, 16 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT... OK
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000                                                                                                                                            
+                                                                                                                                                                          
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)                                                                                                                                     
+starting USB...                                                                                                                                                           
+Bus xhci_pci: Register 5000420 NbrPorts 5                                                                                                                                 
+Starting the controller                                                                                                                                                   
+USB XHCI 1.00                                                                                                                                                             
+scanning bus xhci_pci for devices... 2 USB Device(s) found                                                                                                                
+       scanning usb for storage devices... 0 Storage Device(s) found                                                                                                      
+Hit any key to stop autoboot:  0                                                                                                                                          
+Card did not respond to voltage select! : -110                                                                                                                            
+No EFI system partition                                                                                                                                                   
+No EFI system partition                                                                                                                                                   
+Failed to persist EFI variables                                                                                                                                           
+No EFI system partition                                                                                                                                                   
+Failed to persist EFI variables                                                                                                                                           
+No EFI system partition                                                                                                                                                   
+Failed to persist EFI variables                                                                                                                                           
+** Booting bootflow '<NULL>' with efi_mgr                                                                                                                                 
+Loading Boot0000 'mmc 0' failed                                                                                                                                           
+EFI boot manager: Cannot load any image                                                                                                                                   
+Boot failed (err=-14)                                                                                                                                                     
+Card did not respond to voltage select! : -110                                                                                                                            
+ethernet@7d580000 Waiting for PHY auto negotiation to complete......... TIMEOUT !                                                                                         
+bcmgenet: PHY startup failed: -110                                                                                                                                        
+ethernet@7d580000 Waiting for PHY auto negotiation to complete......... TIMEOUT !                                                                                         
+bcmgenet: PHY startup failed: -110                                                                                                                                        
+U-Boot> version                                                                                                                                                           
+U-Boot 2024.10 (Dec 10 2026 - 00:17:58 -0500)                                                                                                                             
+                                                                                                                                                                          
+U-Boot> bdinfo                                                                                                                                                            
+boot_params = 0x0000000000000100                                                                                                                                          
+DRAM bank   = 0x0000000000000000                                                                                                                                          
+-> start    = 0x0000000000000000                                                                                                                                          
+-> size     = 0x000000003b400000                                                                                                                                          
+DRAM bank   = 0x0000000000000001                                                                                                                                          
+-> start    = 0x0000000040000000                                                                                                                                          
+-> size     = 0x00000000bc000000                                                                                                                                          
+flashstart  = 0x0000000000000000                                                                                                                                          
+flashsize   = 0x0000000000000000                                                                                                                                          
+flashoffset = 0x0000000000000000                                                                                                                                          
+baudrate    = 115200 bps                                                                                                                                                  
+relocaddr   = 0x000000003b34c000                                                                                                                                          
+reloc off   = 0x000000003b34c000                                                                                                                                          
+Build       = 64-bit                                                                                                                                                      
+current eth = ethernet@7d580000                                                                                                                                           
+ethaddr     = 88:a2:9e:74:63:d6                                                                                                                                           
+IP addr     = <NULL>                                                                                                                                                      
+fdt_blob    = 0x000000003af39c20                                                                                                                                          
+new_fdt     = 0x000000003af39c20                                                                                                                                          
+fdt_size    = 0x000000000000e140                                                                                                                                          
+Video       = fb inactive                                                                                                                                                 
+lmb_dump_all:                                                                                                                                                             
+ memory.cnt = 0x2 / max = 0x10                                                                                                                                            
+ memory[0]      [0x0-0x3b3fffff], 0x3b400000 bytes flags: 0                                                                                                               
+ memory[1]      [0x40000000-0xfbffffff], 0xbc000000 bytes flags: 0                                                                                                        
+ reserved.cnt = 0x6 / max = 0x10                                                                                                                                          
+ reserved[0]    [0x0-0xfff], 0x00001000 bytes flags: 0                                                                                                                    
+ reserved[1]    [0x39f07000-0x3b3fffff], 0x014f9000 bytes flags: 0                                                                                                        
+ reserved[2]    [0x3ef62e80-0x3ef6327f], 0x00000400 bytes flags: 4                                                                                                        
+ reserved[3]    [0x3ef632c0-0x3ef632f5], 0x00000036 bytes flags: 4                                                                                                        
+ reserved[4]    [0x40000000-0xfbffffff], 0xbc000000 bytes flags: 0                                                                                                        
+ reserved[5]    [0xfe100000-0xfe100fff], 0x00001000 bytes flags: 0                                                                                                        
+devicetree  = board                                                                                                                                                       
+arch_number = 0x0000000000000000                                                                                                                                          
+TLB addr    = 0x000000003b3f0000                                                                                                                                          
+irq_sp      = 0x000000003af39c10                                                                                                                                          
+sp start    = 0x000000003af39c10                                                                                                                                          
+Early malloc usage: 960 / 2000     
